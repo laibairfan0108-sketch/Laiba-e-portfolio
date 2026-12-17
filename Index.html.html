@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laiba Irfan | E-Portfolio</title>
+<style>
+:root{--ink:#20283a;--muted:#647087;--accent:#7257c7;--soft:#f3f0fb;--line:#e7e4ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fbfaff;line-height:1.65}
+header{background:linear-gradient(135deg,#292044,#654eb0);color:white;padding:22px max(6vw,22px);position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.3px}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px;opacity:.94}nav a:hover{text-decoration:underline}
+.hero{padding:88px max(7vw,24px) 78px;background:linear-gradient(120deg,#f0ebff,#fff 70%);display:grid;grid-template-columns:1.4fr .6fr;gap:35px;align-items:center}
+.kicker{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:12px 0 18px;letter-spacing:-1.5px}
+.hero p{max-width:650px;color:#505a70;font-size:18px}
+.portrait{width:190px;height:190px;border-radius:50%;background:#ddd3fa;color:#503c91;display:grid;place-items:center;font-size:58px;font-weight:700;justify-self:center;border:9px solid white;box-shadow:0 12px 35px #39246a20}
+.btn{display:inline-block;margin-top:14px;background:var(--accent);color:white;text-decoration:none;padding:11px 19px;border-radius:8px;font-weight:700;font-size:14px}
+section{padding:66px max(7vw,24px);max-width:1200px;margin:auto}
+h2{font-size:30px;margin:0 0 8px} .intro{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:15px;padding:23px;box-shadow:0 8px 25px #2a1b4a08}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:#59647a}.tag{display:inline-block;margin:12px 6px 0 0;padding:4px 9px;border-radius:20px;background:var(--soft);color:#5c469e;font-size:12px;font-weight:700}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skills span{background:white;border:1px solid var(--line);padding:9px 14px;border-radius:9px;color:#51456f}
+.item{border-left:3px solid #b9a8ed;padding:3px 0 4px 19px;margin:0 0 20px}
+.contact{background:#292044;color:white;border-radius:18px;padding:32px}.contact p{color:#e3def4}.contact a{color:white}
+footer{text-align:center;padding:25px;color:#7b8190;font-size:13px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:60px}.portrait{grid-row:1;justify-self:start;width:125px;height:125px;font-size:40px}.grid{grid-template-columns:1fr}header{position:static}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">LAIBA IRFAN · E-PORTFOLIO</div>
+  <nav>
+    <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#work">My Work</a><a href="#reflection">Reflection</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <div class="kicker">Academic & Professional Portfolio</div>
+    <h1>Learning, creating<br>and growing.</h1>
+    <p>Hello! I am Laiba Irfan, a university student interested in business, technology and professional communication. This portfolio presents selected academic work, practical projects and skills that reflect my learning and development.</p>
+    <a class="btn" href="#work">Explore My Work</a>
+  </div>
+  <div class="portrait" aria-label="Initials LI">LI</div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="intro">A short introduction</p>
+  <div class="card">
+    <p>I am a motivated undergraduate student who enjoys learning new concepts and applying them to practical tasks. Through coursework and group projects, I have developed skills in communication, problem-solving, teamwork, research and basic programming. My goal is to continue improving these abilities and use them in a professional environment.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2><p class="intro">My academic background</p>
+  <div class="card">
+    <h3>Bachelor's Degree — In Progress</h3>
+    <p><strong>Program:</strong> Business and Information Technology (edit if your official program title is different)</p>
+    <p><strong>Institution:</strong> [Add your university name]</p>
+    <p><strong>Relevant areas:</strong> Management, computer programming, networking, accounting and technical communication.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills & Competencies</h2><p class="intro">Abilities developed through study and practical work</p>
+  <div class="skills">
+    <span>Written Communication</span><span>Teamwork</span><span>Problem-Solving</span><span>Research</span><span>Presentation Skills</span><span>Time Management</span><span>Python Basics</span><span>OOP Concepts</span><span>Networking Fundamentals</span><span>MS Office</span>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Selected Work & Artifacts</h2>
+  <p class="intro">Examples of academic work that provide evidence of my knowledge and abilities. Add screenshots, PDFs or links to the actual work before publishing.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>1. Cinema Booking System</h3>
+      <p>An academic programming project focused on a cinema booking system. It demonstrates planning a simple application, organising information and applying programming concepts to a practical scenario.</p>
+      <span class="tag">Programming</span><span class="tag">Problem-Solving</span>
+      <p style="margin-top:13px"><strong>Evidence:</strong> [Add project report, code screenshots or presentation]</p>
+    </article>
+    <article class="card">
+      <h3>2. Smoke Squad Fast Food Project</h3>
+      <p>A group business project analysing a fast-food business near a university. The work included customer feedback, SWOT analysis and recommendations for improving the business.</p>
+      <span class="tag">Business Analysis</span><span class="tag">Teamwork</span>
+      <p style="margin-top:13px"><strong>Evidence:</strong> [Add report, survey results or presentation]</p>
+    </article>
+    <article class="card">
+      <h3>3. Python & OOP Exercises</h3>
+      <p>Programming exercises using classes and objects, constructors, encapsulation and composition. These tasks helped strengthen logical thinking and understanding of object-oriented programming.</p>
+      <span class="tag">Python</span><span class="tag">OOP</span>
+      <p style="margin-top:13px"><strong>Evidence:</strong> [Add code files or screenshots]</p>
+    </article>
+    <article class="card">
+      <h3>4. Computer Networking Assignments</h3>
+      <p>Coursework on networking concepts such as subnetting, network management, ICMP, SNMP, network security and modern networking trends.</p>
+      <span class="tag">Networking</span><span class="tag">Technical Knowledge</span>
+      <p style="margin-top:13px"><strong>Evidence:</strong> [Add assignment PDF or selected pages]</p>
+    </article>
+    <article class="card">
+      <h3>5. Technical Communication Writing</h3>
+      <p>Written coursework involving clear, organised and professional communication. This work demonstrates the ability to present information in an understandable and appropriate format.</p>
+      <span class="tag">Writing</span><span class="tag">Communication</span>
+      <p style="margin-top:13px"><strong>Evidence:</strong> [Add a report, memo, email or writing sample]</p>
+    </article>
+    <article class="card">
+      <h3>6. Presentations & Reports</h3>
+      <p>Selected class presentations and reports show my ability to organise information, explain ideas and contribute to academic tasks.</p>
+      <span class="tag">Presentation</span><span class="tag">Organisation</span>
+      <p style="margin-top:13px"><strong>Evidence:</strong> [Add presentation slides or report]</p>
+    </article>
+  </div>
+</section>
+
+<section id="reflection">
+  <h2>Professional Reflection</h2><p class="intro">How this portfolio demonstrates my competencies</p>
+  <div class="card">
+    <p>This e-portfolio demonstrates my professional competencies by presenting real examples of my academic work. Projects show my problem-solving, technical and teamwork abilities, while reports and writing samples demonstrate communication and organisation. Presentations provide evidence of how I explain ideas and share information.</p>
+    <div class="item"><h3>Accessibility</h3><p>The portfolio should be easy to open on phones and computers. Clear headings, readable text and working links help visitors find information quickly.</p></div>
+    <div class="item"><h3>Organisation</h3><p>Work is arranged into sections with clear titles and descriptions. This structure helps employers understand my education, skills and achievements without confusion.</p></div>
+    <div class="item"><h3>Privacy</h3><p>Only appropriate academic and professional information should be shared. Personal contact details, private documents and other people's information should be protected.</p></div>
+    <div class="item"><h3>Regular Updating</h3><p>The portfolio should be updated when I complete new projects, gain skills or receive certificates. Keeping it current ensures that it represents my latest abilities and progress.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2>Contact</h2>
+    <p>I welcome opportunities to learn, collaborate and develop professionally.</p>
+    <p><strong>Email:</strong> [Add your professional email]</p>
+    <p><strong>LinkedIn:</strong> [Add your LinkedIn profile link, if available]</p>
+    <p><strong>Location:</strong> Pakistan</p>
+  </div>
+</section>
+</main>
+<footer>© 2026 Laiba Irfan · Academic E-Portfolio</footer>
+</body>
+</html>
